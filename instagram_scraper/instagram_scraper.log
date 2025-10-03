@@ -1,0 +1,132 @@
+2025-07-11 19:33:43,868 - INFO - 🚀 Starting Instagram Profile Scraper
+2025-07-11 19:33:57,494 - INFO - 🌐 Navigating to Instagram...
+2025-07-11 19:34:20,381 - INFO - 🔐 Attempting login...
+2025-07-11 19:35:32,736 - INFO - ✅ Login successful
+2025-07-11 19:35:32,754 - INFO - 📁 Created new CSV file: instagram_profiles_20250711_193532.csv
+2025-07-11 19:35:32,755 - INFO - ✓ Loaded 0 existing profiles from CSV
+2025-07-11 19:35:32,756 - INFO - 🎯 Target: 500 profiles | Current: 0
+2025-07-11 19:35:32,756 - INFO - 📋 Hashtags to process: #paris, #lyon, #travel, #france, #parislife, #lyonlife, #travelphotography, #instatravel, #frenchculture, #wanderlust
+2025-07-11 19:35:32,764 - INFO - 🏷️  Starting hashtag: #paris
+2025-07-11 19:35:44,663 - INFO - 📄 Processing 18 posts (scroll 1/50)
+2025-07-11 19:36:07,173 - INFO - 👤 Analyzing @itssoparis
+2025-07-11 19:36:27,433 - INFO - ⏭️  Skipping @itssoparis - 319,000 followers (outside target range)
+2025-07-11 19:37:01,596 - INFO - 👤 Analyzing @dharrent
+2025-07-11 19:37:44,295 - INFO - ✅ Saved @dharrent (10,000 followers) - Total: 1
+2025-07-11 19:38:07,067 - INFO - 👤 Analyzing @jeffreymilstein
+2025-07-11 19:38:30,132 - INFO - ✅ Saved @jeffreymilstein (48,700 followers) - Total: 2
+2025-07-11 19:38:55,769 - INFO - 👤 Analyzing @georgiannalane
+2025-07-11 19:39:05,675 - INFO - ⏭️  Skipping @georgiannalane - 108,000 followers (outside target range)
+2025-07-11 19:39:49,695 - INFO - 👤 Analyzing @rmc_sport
+2025-07-11 19:40:22,641 - INFO - ⏭️  Skipping @rmc_sport - 783,000 followers (outside target range)
+2025-07-11 19:40:49,165 - INFO - 👤 Analyzing @viintagedaily
+2025-07-11 19:40:58,088 - INFO - ⏭️  Skipping @viintagedaily - 1,100,000 followers (outside target range)
+2025-07-11 19:41:23,980 - INFO - 👤 Analyzing @lecafedeflore
+2025-07-11 19:41:32,654 - INFO - ⏭️  Skipping @lecafedeflore - 148,000 followers (outside target range)
+2025-07-11 19:41:57,754 - INFO - 👤 Analyzing @imzefyr
+2025-07-11 19:42:20,568 - INFO - ✅ Saved @imzefyr (10,500 followers) - Total: 3
+2025-07-11 19:42:38,116 - INFO - 👤 Analyzing @minywander
+2025-07-11 19:42:46,761 - INFO - ⏭️  Skipping @minywander - 87,600 followers (outside target range)
+2025-07-11 19:43:06,950 - INFO - 👤 Analyzing @travellingcloset
+2025-07-11 19:43:19,365 - INFO - ✅ Saved @travellingcloset (38,500 followers) - Total: 4
+2025-07-11 19:43:42,349 - INFO - 👤 Analyzing @nayer
+2025-07-11 19:43:50,872 - INFO - ⏭️  Skipping @nayer - 3,200,000 followers (outside target range)
+2025-07-11 19:44:15,097 - INFO - 👤 Analyzing @prachisingh2202
+2025-07-11 19:44:33,830 - INFO - ⏭️  Skipping @prachisingh2202 - 60,700 followers (outside target range)
+2025-07-11 19:44:55,219 - INFO - 👤 Analyzing @krawzap
+2025-07-11 19:45:03,727 - INFO - ⏭️  Skipping @krawzap - 888,000 followers (outside target range)
+2025-07-11 19:45:29,119 - INFO - 👤 Analyzing @_ilierk_
+2025-07-11 19:45:38,076 - INFO - ✅ Saved @_ilierk_ (6,696 followers) - Total: 5
+2025-07-11 19:45:50,702 - INFO - 📄 Processing 18 posts (scroll 2/50)
+2025-07-11 19:45:58,879 - INFO - 👤 Analyzing @photographizemag
+2025-07-11 19:46:16,410 - INFO - ⏭️  Skipping @photographizemag - 509,000 followers (outside target range)
+2025-07-11 19:46:36,460 - INFO - 👤 Analyzing @lifebyvivien
+2025-07-11 19:46:44,873 - INFO - ✅ Saved @lifebyvivien (8,425 followers) - Total: 6
+2025-07-11 19:47:06,261 - INFO - 👤 Analyzing @saintgermaindespres_org
+2025-07-11 19:47:14,967 - INFO - ⏭️  Skipping @saintgermaindespres_org - 169,000 followers (outside target range)
+2025-07-11 19:47:44,109 - INFO - 👤 Analyzing @lumadeline
+2025-07-11 19:47:52,767 - INFO - ⏭️  Skipping @lumadeline - 1,600,000 followers (outside target range)
+2025-07-11 19:48:10,890 - INFO - 📄 Processing 18 posts (scroll 3/50)
+2025-07-11 19:48:31,094 - INFO - 👤 Analyzing @majamalnar
+2025-07-11 19:48:40,960 - INFO - ⏭️  Skipping @majamalnar - 1,400,000 followers (outside target range)
+2025-07-11 19:49:04,323 - INFO - 📄 Processing 18 posts (scroll 4/50)
+2025-07-11 19:49:21,329 - INFO - 📄 Processing 42 posts (scroll 5/50)
+2025-07-11 19:49:39,258 - INFO - 📅 Skipping old post
+2025-07-11 19:50:14,526 - INFO - 👤 Analyzing @itssoparis
+2025-07-11 19:50:22,921 - INFO - ⏭️  Skipping @itssoparis - 319,000 followers (outside target range)
+2025-07-11 19:50:36,106 - INFO - 📄 Processing 18 posts (scroll 6/50)
+2025-07-11 19:50:54,007 - INFO - 📄 Processing 42 posts (scroll 7/50)
+2025-07-11 19:51:16,105 - INFO - 👤 Analyzing @france.enthusiast
+2025-07-11 19:51:24,836 - INFO - ⏭️  Skipping @france.enthusiast - 65,099 followers (outside target range)
+2025-07-11 19:51:43,987 - INFO - 📄 Processing 36 posts (scroll 8/50)
+2025-07-11 19:52:05,071 - INFO - 👤 Analyzing @igor_paris_photographer
+2025-07-11 19:52:13,996 - INFO - ✅ Saved @igor_paris_photographer (3,023 followers) - Total: 7
+2025-07-11 19:52:30,560 - INFO - 📄 Processing 18 posts (scroll 9/50)
+2025-07-11 19:52:54,763 - INFO - 📄 Processing 42 posts (scroll 10/50)
+2025-07-11 19:53:42,947 - INFO - 👤 Analyzing @krawzap
+2025-07-11 19:54:18,489 - INFO - ⏭️  Skipping @krawzap - 888,000 followers (outside target range)
+2025-07-11 19:54:37,938 - INFO - 📄 Processing 18 posts (scroll 11/50)
+2025-07-11 19:54:59,884 - INFO - 📄 Processing 42 posts (scroll 12/50)
+2025-07-11 19:55:34,631 - INFO - 👤 Analyzing @madufault
+2025-07-11 19:55:45,503 - INFO - ⏭️  Skipping @madufault - 58,600 followers (outside target range)
+2025-07-11 19:56:17,162 - INFO - 📄 Processing 18 posts (scroll 13/50)
+2025-07-11 19:56:38,390 - INFO - 📄 Processing 42 posts (scroll 14/50)
+2025-07-11 19:57:16,153 - INFO - 👤 Analyzing @themagger
+2025-07-11 19:57:25,855 - INFO - ⏭️  Skipping @themagger - 583,000 followers (outside target range)
+2025-07-11 19:57:48,722 - INFO - 📄 Processing 36 posts (scroll 15/50)
+2025-07-11 19:58:45,824 - INFO - 👤 Analyzing @theurbantellers
+2025-07-11 19:59:03,415 - INFO - ⏭️  Skipping @theurbantellers - 130,000 followers (outside target range)
+2025-07-11 19:59:41,046 - INFO - 📄 Processing 18 posts (scroll 16/50)
+2025-07-11 20:00:08,517 - INFO - 📄 Processing 42 posts (scroll 17/50)
+2025-07-11 20:01:13,103 - INFO - 👤 Analyzing @girlstravelsnap
+2025-07-11 20:01:22,607 - INFO - ⏭️  Skipping @girlstravelsnap - 65,400 followers (outside target range)
+2025-07-11 20:01:39,848 - INFO - 📄 Processing 18 posts (scroll 18/50)
+2025-07-11 20:02:03,740 - INFO - 📄 Processing 42 posts (scroll 19/50)
+2025-07-11 20:03:03,019 - INFO - 👤 Analyzing @aparisianmoment
+2025-07-11 20:03:11,762 - INFO - ⏭️  Skipping @aparisianmoment - 85,900 followers (outside target range)
+2025-07-11 20:03:48,033 - INFO - 📄 Processing 18 posts (scroll 20/50)
+2025-07-11 20:04:14,228 - INFO - 📄 Processing 42 posts (scroll 21/50)
+2025-07-11 20:05:40,020 - INFO - 👤 Analyzing @parisiansundays
+2025-07-11 20:05:49,366 - INFO - ✅ Saved @parisiansundays (8,747 followers) - Total: 8
+2025-07-11 20:06:14,246 - INFO - 📄 Processing 18 posts (scroll 22/50)
+2025-07-11 20:06:46,970 - INFO - 📄 Processing 42 posts (scroll 23/50)
+2025-07-11 20:07:44,995 - ERROR - ❌ Error scraping #paris: ElementHandle.get_attribute: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator(":scope")
+
+2025-07-11 20:07:59,288 - INFO - 🏷️  Starting hashtag: #lyon
+2025-07-11 20:08:42,786 - INFO - 📄 Processing 18 posts (scroll 1/50)
+2025-07-11 20:08:54,581 - INFO - 👤 Analyzing @steflirot
+2025-07-11 20:09:44,426 - INFO - ✅ Saved @steflirot (12,400 followers) - Total: 9
+2025-07-11 20:10:10,801 - INFO - 👤 Analyzing @oliver_krautscheid
+2025-07-11 20:10:21,067 - INFO - ✅ Saved @oliver_krautscheid (19,700 followers) - Total: 10
+2025-07-11 20:11:09,472 - INFO - 👤 Analyzing @bea_alberti_
+2025-07-11 20:11:28,437 - INFO - ✅ Saved @bea_alberti_ (6,374 followers) - Total: 11
+2025-07-11 20:11:56,893 - INFO - 👤 Analyzing @christopher.snow.photography
+2025-07-11 20:12:40,818 - INFO - ✅ Saved @christopher.snow.photography (3,574 followers) - Total: 12
+2025-07-11 20:13:05,790 - INFO - 👤 Analyzing @li.cityscape
+2025-07-11 20:13:37,549 - INFO - ✅ Saved @li.cityscape (30,900 followers) - Total: 13
+2025-07-11 20:14:13,355 - INFO - 👤 Analyzing @archi_tradition
+2025-07-11 20:15:15,929 - INFO - ✅ Saved @archi_tradition (26,500 followers) - Total: 14
+2025-07-11 20:15:46,903 - INFO - 👤 Analyzing @julien_l_h
+2025-07-11 20:16:50,738 - INFO - ✅ Saved @julien_l_h (23,400 followers) - Total: 15
+2025-07-11 20:17:23,556 - INFO - 👤 Analyzing @vivrelyon
+2025-07-11 20:17:33,909 - INFO - ⏭️  Skipping @vivrelyon - 100,000 followers (outside target range)
+2025-07-11 20:18:39,681 - INFO - 📅 Skipping old post
+2025-07-11 20:19:15,244 - INFO - 👤 Analyzing @onlylyon
+2025-07-11 20:19:49,120 - INFO - ⏭️  Skipping @onlylyon - 166,000 followers (outside target range)
+2025-07-11 20:20:14,333 - INFO - 👤 Analyzing @manu_cnyr
+2025-07-11 20:20:27,583 - INFO - ✅ Saved @manu_cnyr (10,900 followers) - Total: 16
+2025-07-11 20:21:12,724 - INFO - 👤 Analyzing @luc_kent
+2025-07-11 20:22:15,564 - INFO - ✅ Saved @luc_kent (4,486 followers) - Total: 17
+2025-07-11 20:22:43,278 - INFO - 👤 Analyzing @hotellyonmetropole
+2025-07-11 20:23:18,717 - INFO - ✅ Saved @hotellyonmetropole (10,700 followers) - Total: 18
+2025-07-11 20:23:56,016 - INFO - 📅 Skipping old post
+2025-07-11 20:24:54,143 - INFO - 👤 Analyzing @mline17
+2025-07-12 14:07:14,281 - INFO - 🚀 Starting Instagram Profile Scraper
+2025-07-12 14:07:38,352 - INFO - 🌐 Navigating to Instagram...
+2025-07-12 14:07:44,616 - INFO - ✓ Already logged in
+2025-07-12 14:07:44,673 - INFO - ✓ Loaded 18 existing profiles from CSV
+2025-07-12 14:07:44,676 - INFO - 🎯 Target: 500 profiles | Current: 18
+2025-07-12 14:07:44,678 - INFO - 📋 Hashtags to process: #paris, #lyon, #travel, #france, #parislife, #lyonlife, #travelphotography, #instatravel, #frenchculture, #wanderlust
+2025-07-12 14:07:44,682 - INFO - 🏷️  Starting hashtag: #paris
+2025-07-12 14:07:53,748 - INFO - 📄 Processing 18 posts (scroll 1/50)

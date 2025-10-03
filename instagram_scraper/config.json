@@ -1,0 +1,25 @@
+{
+  "hashtags": [
+    "paris",
+    "lyon",
+    "travel",
+    "france",
+    "parislife",
+    "lyonlife",
+    "travelphotography",
+    "instatravel",
+    "frenchculture",
+    "wanderlust"],
+  "max_posts_per_hashtag": 2000,
+  "max_profiles": 500,
+  "delay_between_actions": [5, 10],
+  "log_level": "INFO",
+  "user_data_dir": "instagram_user_data",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "locale": "en-GB",
+"timezone_id": "Europe/Paris"
+
+}

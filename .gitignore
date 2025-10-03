@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+.py[cod]
+.pyo
+.pyd
+.pyc
+.pdb
+.egg
+.egg-info/
+dist/
+build/
+.log
+
+# Virtual Environment
+.venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+
+# CSV & Progress Files
+.csv
+scraper_progress.json
+
+# IDEs
+.vscode/
+.idea/
+ .sublime-project
+ .sublime-workspace
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Playwright / Browser Data
+user_data/

@@ -1,0 +1,74 @@
+2025/07/11-19:33:55.840 3ef4 Creating DB C:\Users\pavilion14\OneDrive\Desktop\scraperInsta\instagram_scraper\instagram_user_data\Default\Local Storage\leveldb since it was missing.
+2025/07/11-19:33:55.916 3ef4 Reusing MANIFEST C:\Users\pavilion14\OneDrive\Desktop\scraperInsta\instagram_scraper\instagram_user_data\Default\Local Storage\leveldb/MANIFEST-000001
+2025/07/11-19:37:15.524 3c24 Level-0 table #5: started
+2025/07/11-19:37:15.575 3c24 Level-0 table #5: 33453 bytes OK
+2025/07/11-19:37:15.597 3c24 Delete type=0 #3
+2025/07/11-19:39:12.282 3c24 Level-0 table #7: started
+2025/07/11-19:39:14.805 3c24 Level-0 table #7: 18510 bytes OK
+2025/07/11-19:39:15.620 3c24 Delete type=0 #4
+2025/07/11-19:41:15.526 3c24 Level-0 table #9: started
+2025/07/11-19:41:15.539 3c24 Level-0 table #9: 17838 bytes OK
+2025/07/11-19:41:15.558 3c24 Delete type=0 #6
+2025/07/11-19:42:47.883 3c24 Level-0 table #11: started
+2025/07/11-19:42:47.896 3c24 Level-0 table #11: 16428 bytes OK
+2025/07/11-19:42:47.901 3c24 Delete type=0 #8
+2025/07/11-19:44:56.239 3c24 Level-0 table #13: started
+2025/07/11-19:44:56.251 3c24 Level-0 table #13: 16399 bytes OK
+2025/07/11-19:44:56.254 3c24 Delete type=0 #10
+2025/07/11-19:47:07.505 3c24 Level-0 table #15: started
+2025/07/11-19:47:07.519 3c24 Level-0 table #15: 19255 bytes OK
+2025/07/11-19:47:07.522 3c24 Delete type=0 #12
+2025/07/11-19:47:07.525 3c24 Compacting 4@0 + 1@1 files
+2025/07/11-19:47:07.542 3c24 Generated table #16@0: 364 keys, 18366 bytes
+2025/07/11-19:47:07.542 3c24 Compacted 4@0 + 1@1 files => 18366 bytes
+2025/07/11-19:47:07.543 3c24 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/07/11-19:47:07.545 3c24 Delete type=2 #7
+2025/07/11-19:47:07.545 3c24 Delete type=2 #9
+2025/07/11-19:47:07.545 3c24 Delete type=2 #11
+2025/07/11-19:47:07.546 3c24 Delete type=2 #13
+2025/07/11-19:47:07.546 3c24 Delete type=2 #15
+2025/07/11-19:49:15.568 3ef4 Level-0 table #18: started
+2025/07/11-19:49:15.633 3ef4 Level-0 table #18: 19884 bytes OK
+2025/07/11-19:49:15.654 3ef4 Delete type=0 #14
+2025/07/11-19:52:15.541 3ef4 Level-0 table #20: started
+2025/07/11-19:52:16.350 3ef4 Level-0 table #20: 17758 bytes OK
+2025/07/11-19:52:16.354 3ef4 Delete type=0 #17
+2025/07/11-19:56:15.560 3c24 Level-0 table #22: started
+2025/07/11-19:56:15.583 3c24 Level-0 table #22: 17810 bytes OK
+2025/07/11-19:56:15.592 3c24 Delete type=0 #19
+2025/07/11-20:03:04.394 3ef4 Level-0 table #24: started
+2025/07/11-20:03:04.458 3ef4 Level-0 table #24: 16301 bytes OK
+2025/07/11-20:03:04.464 3ef4 Delete type=0 #21
+2025/07/11-20:03:04.468 3c24 Compacting 4@0 + 1@1 files
+2025/07/11-20:03:04.489 3c24 Generated table #25@0: 597 keys, 24257 bytes
+2025/07/11-20:03:04.490 3c24 Compacted 4@0 + 1@1 files => 24257 bytes
+2025/07/11-20:03:04.503 3c24 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/07/11-20:03:04.506 3c24 Delete type=2 #16
+2025/07/11-20:03:04.507 3c24 Delete type=2 #18
+2025/07/11-20:03:04.507 3c24 Delete type=2 #20
+2025/07/11-20:03:04.508 3c24 Delete type=2 #22
+2025/07/11-20:03:04.508 3c24 Delete type=2 #24
+2025/07/11-20:10:11.799 3c24 Level-0 table #27: started
+2025/07/11-20:10:11.823 3c24 Level-0 table #27: 27675 bytes OK
+2025/07/11-20:10:11.831 3c24 Delete type=0 #23
+2025/07/11-20:13:17.920 3c24 Level-0 table #29: started
+2025/07/11-20:13:20.384 3c24 Level-0 table #29: 24061 bytes OK
+2025/07/11-20:13:21.514 3c24 Delete type=0 #26
+2025/07/11-20:16:16.906 3c24 Level-0 table #31: started
+2025/07/11-20:16:17.027 3c24 Level-0 table #31: 16463 bytes OK
+2025/07/11-20:16:17.127 3c24 Delete type=0 #28
+2025/07/11-20:18:16.502 3ef4 Level-0 table #33: started
+2025/07/11-20:18:18.788 3ef4 Level-0 table #33: 21129 bytes OK
+2025/07/11-20:18:18.842 3ef4 Delete type=0 #30
+2025/07/11-20:18:18.879 3ef4 Compacting 4@0 + 1@1 files
+2025/07/11-20:18:18.968 3ef4 Generated table #34@0: 840 keys, 53048 bytes
+2025/07/11-20:18:18.968 3ef4 Compacted 4@0 + 1@1 files => 53048 bytes
+2025/07/11-20:18:18.973 3ef4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/07/11-20:18:18.996 3ef4 Delete type=2 #25
+2025/07/11-20:18:18.999 3ef4 Delete type=2 #27
+2025/07/11-20:18:18.999 3ef4 Delete type=2 #29
+2025/07/11-20:18:18.999 3ef4 Delete type=2 #31
+2025/07/11-20:18:19.003 3ef4 Delete type=2 #33
+2025/07/11-20:22:15.630 3c24 Level-0 table #36: started
+2025/07/11-20:22:15.699 3c24 Level-0 table #36: 17024 bytes OK
+2025/07/11-20:22:15.708 3c24 Delete type=0 #32
